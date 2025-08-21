@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Student Grading</title>
+    </head>
+    <body>
+        <h2>Student Grading system</h2>
+        <input type="number" id="marks" placeholder="Enter marks"><br><br>
+        <button id="gradebtn" onclick="calculateGrade()">calculate Grade</button><br><br>
+        <h3 id="grade"></h3>
+        <script>
+            function calculateGrade() {
+                let marks = document.getElementById("marks").value;
+                let grade;
+
+                if (marks >= 90) {
+                    grade = "A";
+                } else if (marks >= 80) {
+                    grade = "B";
+                } else if (marks >= 70) {
+                    grade = "C";
+                } else if (marks >= 60) {
+                    grade = "D";
+                } else if (marks >= 50) {
+                    grade = "E";
+                } else {
+                    grade = "F";
+                }
+
+                document.getElementById("grade").innerText = "Your Grade is: " + grade;
+            }
+        </script>
+    </body>
+</html>
